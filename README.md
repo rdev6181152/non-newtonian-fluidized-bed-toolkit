@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
-[![Tests](https://img.shields.io/badge/pytest-verified-166534)](tests/test_toolkit.py)
+[![CI](https://github.com/rdev6181152/non-newtonian-fluidized-bed-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/rdev6181152/non-newtonian-fluidized-bed-toolkit/actions/workflows/ci.yml)
 [![ANSYS Fluent UDF](https://img.shields.io/badge/ANSYS%20Fluent-C%20UDF%20Included-D97706)](fluent_udfs/non_newtonian_viscosity.c)
 
 An open-source, unit-tested Python library and ANSYS Fluent UDF suite for **non-Newtonian rheology modeling**, **Euler–Euler interphase drag closures**, and **two-/three-phase fluidized- and ebullated-bed reactor hydrodynamics**.
